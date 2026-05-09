@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>VoiceTreasury · AI Voice Financial Assistant for DAOs</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <div class="all-project center-column">
+        <div class="project-header">
+            <h1 class="project-title">VoiceTreasury</h1>
+            <p class="project-tagline">AI-Powered Voice Financial Assistant for Web3 Teams & DAOs</p>
+            <div class="title-decoration"></div>
+        </div>
+        <div class="glass-panel center-column">
+            <!-- main microphone zone -->
+            <div class="mic-wrapper">
+                <button class="mic-btn" id="micButton" aria-label="Voice command">
+                    <span class="mic-icon">🎙️</span>
+                </button>
+            </div>
+            <div class="ask-text">Ask Your Treasury...</div>
+
+            <!-- Dynamic UI panels -->
+            <div id="waveContainer" class="wave-container hidden">
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+                <div class="wave-bar"></div>
+            </div>
+
+            <div id="liveTranscriptContainer" class="live-text hidden">
+                <span id="liveTranscriptText"></span>
+            </div>
+
+            <div id="loadingContainer" class="loader-container hidden">
+                <div class="spinner"></div>
+                <div class="thinking-text">Analyzing treasury...</div>
+            </div>
+
+            <!-- result screen -->
+            <div id="resultContainer" class="hidden" style="width:100%">
+                <div class="result-card">
+                    <div class="metrics-grid">
+                        <div class="metric">
+                            <div class="metric-label">BALANCE</div>
+                            <div class="metric-value" id="balanceValue">-- SOL</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-label">RUNWAY</div>
+                            <div class="metric-value" id="runwayValue">-- days</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-label">RISK</div>
+                            <div class="metric-value"><span id="riskBadge" class="risk-badge">—</span></div>
+                        </div>
+                    </div>
+                    <div style="text-align:center; margin-bottom: 8px;">
+                        <span class="decision-badge" id="decisionText">—</span>
+                    </div>
+                    <div class="ai-response" id="aiResponseText">
+                        AI explanation will appear here.
+                    </div>
+                    <div class="action-buttons">
+                        <button id="playAudioBtn" class="btn-secondary">🔊 Play voice response</button>
+                        <button id="stopAudioBtn" class="btn-secondary stop-btn">⏹️ Stop voice</button>
+                        <button id="retryBtn" class="btn-secondary">🔄 Ask another question</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-note">Powered By VoiceTreasury Team</div>
+        </div>
+    </div>
+</body>
+
+<script src="./script.js"></script>
+
+</html>
