@@ -1,19 +1,27 @@
 💜 VoiceTreasury — AI Voice Treasury Assistant for DAOs
 
-💔 Problem
-DAOs and Web3 teams manage large treasury funds on-chain every day.
-But current treasury tools only show balances and transactions.
-They do not provide:
-real-time risk analysis
-runway prediction
-intelligent financial guidance
-This makes treasury decisions risky and stressful for teams.
+// 🖤 Problem
 
-❤️ Solution
+Modern DAOs and Web3 organizations manage significant on-chain treasury assets across multiple wallets, protocols, and operational expenses.
+
+However, most treasury management platforms only display balances and transaction histories git add .without providing actionable financial intelligence.
+
+Teams still lack:
+
+Real-time treasury risk assessment
+Accurate runway forecasting
+AI-powered financial decision support
+Instant payment safety evaluation before transactions are executed
+
+As a result, treasury operations become reactive, inefficient, and highly vulnerable to poor
+
+// ❤️ Solution
 
 VoiceTreasury is an AI-powered voice financial assistant built on Solana.
+
 Teams can ask treasury questions using voice or text like:
 “Can we spend 3 SOL this week?”
+
 The system instantly analyzes treasury health and responds with:
 runway estimation
 risk level
